@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Weather Prediction Using Markov Chains
 
 A modern, responsive full-stack web application that analyzes historical weather observations from CSV datasets and predicts future weather conditions (**Sunny**, **Cloudy**, **Rainy**) using a real first-order discrete-time **Markov Chain** probability model.
@@ -185,3 +186,7 @@ date,weather,temperature,humidity,precipitation
 ```bash
 python -m unittest discover -s backend/tests -v
 ```
+=======
+# weather-predinction
+its a second year student and create mathematics project its name name is weather prediction using markov chains
+>>>>>>> d055cea375dbb5872cd3f99041e6e575c906ff97
