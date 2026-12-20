@@ -1,0 +1,46 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Runtime uploads can contain user-provided datasets
+/backend/data/uploads/
+
+# Duplicate project backups
+/backend - Copy/
+/frontend - Copy/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
